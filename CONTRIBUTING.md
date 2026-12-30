@@ -87,9 +87,9 @@ bun lint
 bun run format:check
 bun x tsc -p tsconfig.json --noEmit
 bun run build
+bun x playwright install --with-deps
 bun run test:unit
 bun run test:property
-bun x playwright install --with-deps
 bun run preview -- --port 5173  # run this in a separate terminal window and keep it open
 bun run test:e2e
 ```
